@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+Sitemap: https://mskasfalt.ru/sitemap.xml
+
+# Yandex
+User-agent: Yandex
+Allow: /
+Disallow: /admin
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term
+Host: mskasfalt.ru
